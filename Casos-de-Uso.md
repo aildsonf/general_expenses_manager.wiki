@@ -6,7 +6,7 @@
 #### **Definição de Casos de Uso (Como lista de Casos e Fluxos de execução):**
 De acordo com as [Histórias de Usuários](https://github.com/ctrlferr/general_expenses_manager/wiki/Hist%C3%B3rias-de-Usu%C3%A1rios), temos a seguinte lista de Casos de Uso:
 
-***
+---
 
 **[UC001]: Inserir Saldo**
 
